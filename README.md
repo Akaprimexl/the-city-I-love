@@ -1,25 +1,23 @@
-# My Movie List
+# Bakı Bələdçisi
 
-A simple movie watchlist built with Expo and React Native.
+Bakı haqqında qısa məlumatlar və mini viktorina təqdim edən Expo / React Native tətbiqi.
 
-## How does it work?
+## Ekran maketi
 
-Add movies to your list, mark films as watched, star favorites, and filter by watch status. Your list is saved locally with AsyncStorage and remains available after a refresh or app restart.
+Realme telefon görünüşündə GitHub təqdimatı:
 
-<video controls width="320" src="./assets/demo/film-siyahim-demo.webm"></video>
+![Bakı Bələdçisi mini viktorina və reklam kartı ilə Realme ekran maketi](./assets/images/baku-realme-mockup.svg)
 
-[Open the screen recording](./assets/demo/film-siyahim-demo.webm)
+## İmkanlar
 
-## Run locally
+- Bakı haqqında mətn və şəkil
+- Massivdən yaradılan rəngli fakt kartları
+- Xal hesablayan, yenidən oynana bilən mini viktorina
+- Səhifənin sonunda tanıtım kartı
+- Kiçik ekranlarda sürüşdürülən görünüş
 
-1. Install dependencies:
-   `npm install`
+## İşə salmaq
 
-2. Start the app:
-   `npx expo start`
-
-Open the project in Expo Go or a simulator.
-
-
-
-Contact us : akifaliyev@963gmail.com
+1. Asılılıqları quraşdırın: `npm install`
+2. Tətbiqi başladın: `npx expo start`
+3. Expo Go-da açın və ya simulyatordan istifadə edin.
