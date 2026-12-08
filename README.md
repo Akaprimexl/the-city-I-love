@@ -1,3 +1,4 @@
+<img width="1350" height="450" alt="download" src="https://github.com/user-attachments/assets/0cdfbf73-5fa3-4a35-9bb4-a03a0f704f0b" />
 # Bakı Bələdçisi
 
 Bakı haqqında qısa məlumatlar və mini viktorina təqdim edən Expo / React Native tətbiqi.
